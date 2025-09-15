@@ -3,8 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\kaana\\source\\repos\\ASPKontrolleri\\ASPNetKontrolleri_Ders\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A48A2D2F-0B2F-4F5D-885A-A7D629462F27}|ASPKontrolleri\\ASPKontrolleri.csproj|c:\\users\\kaana\\source\\repos\\aspkontrolleri\\aspnetkontrolleri_ders\\aspkontrolleri\\buttonkullanimi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
-      "RelativeMoniker": "D:0:0:{A48A2D2F-0B2F-4F5D-885A-A7D629462F27}|ASPKontrolleri\\ASPKontrolleri.csproj|solutionrelative:aspkontrolleri\\buttonkullanimi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+      "AbsoluteMoniker": "D:0:0:{A48A2D2F-0B2F-4F5D-885A-A7D629462F27}|ASPKontrolleri\\ASPKontrolleri.csproj|c:\\users\\kaana\\source\\repos\\aspkontrolleri\\aspnetkontrolleri_ders\\aspkontrolleri\\alphocakullanicigiris.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A48A2D2F-0B2F-4F5D-885A-A7D629462F27}|ASPKontrolleri\\ASPKontrolleri.csproj|solutionrelative:aspkontrolleri\\alphocakullanicigiris.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A48A2D2F-0B2F-4F5D-885A-A7D629462F27}|ASPKontrolleri\\ASPKontrolleri.csproj|c:\\users\\kaana\\source\\repos\\aspkontrolleri\\aspnetkontrolleri_ders\\aspkontrolleri\\alphocakullanicigiris.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A48A2D2F-0B2F-4F5D-885A-A7D629462F27}|ASPKontrolleri\\ASPKontrolleri.csproj|solutionrelative:aspkontrolleri\\alphocakullanicigiris.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A48A2D2F-0B2F-4F5D-885A-A7D629462F27}|ASPKontrolleri\\ASPKontrolleri.csproj|C:\\Users\\kaana\\source\\repos\\ASPKontrolleri\\ASPNetKontrolleri_Ders\\aspkontrolleri\\basitkullanicigirisi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A48A2D2F-0B2F-4F5D-885A-A7D629462F27}|ASPKontrolleri\\ASPKontrolleri.csproj|solutionrelative:aspkontrolleri\\basitkullanicigirisi.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A48A2D2F-0B2F-4F5D-885A-A7D629462F27}|ASPKontrolleri\\ASPKontrolleri.csproj|c:\\users\\kaana\\source\\repos\\aspkontrolleri\\aspnetkontrolleri_ders\\aspkontrolleri\\basitkullanicigirisi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A48A2D2F-0B2F-4F5D-885A-A7D629462F27}|ASPKontrolleri\\ASPKontrolleri.csproj|solutionrelative:aspkontrolleri\\basitkullanicigirisi.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -19,14 +31,53 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "ButtonKullanimi.aspx",
-              "DocumentMoniker": "C:\\Users\\kaana\\source\\repos\\ASPKontrolleri\\ASPNetKontrolleri_Ders\\ASPKontrolleri\\ButtonKullanimi.aspx",
-              "RelativeDocumentMoniker": "ASPKontrolleri\\ButtonKullanimi.aspx",
-              "ToolTip": "C:\\Users\\kaana\\source\\repos\\ASPKontrolleri\\ASPNetKontrolleri_Ders\\ASPKontrolleri\\ButtonKullanimi.aspx",
-              "RelativeToolTip": "ASPKontrolleri\\ButtonKullanimi.aspx",
+              "Title": "AlpHocaKullaniciGiris.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kaana\\source\\repos\\ASPKontrolleri\\ASPNetKontrolleri_Ders\\ASPKontrolleri\\AlpHocaKullaniciGiris.aspx.cs",
+              "RelativeDocumentMoniker": "ASPKontrolleri\\AlpHocaKullaniciGiris.aspx.cs",
+              "ToolTip": "C:\\Users\\kaana\\source\\repos\\ASPKontrolleri\\ASPNetKontrolleri_Ders\\ASPKontrolleri\\AlpHocaKullaniciGiris.aspx.cs",
+              "RelativeToolTip": "ASPKontrolleri\\AlpHocaKullaniciGiris.aspx.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwB4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T12:38:36.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AlpHocaKullaniciGiris.aspx",
+              "DocumentMoniker": "C:\\Users\\kaana\\source\\repos\\ASPKontrolleri\\ASPNetKontrolleri_Ders\\ASPKontrolleri\\AlpHocaKullaniciGiris.aspx",
+              "RelativeDocumentMoniker": "ASPKontrolleri\\AlpHocaKullaniciGiris.aspx",
+              "ToolTip": "C:\\Users\\kaana\\source\\repos\\ASPKontrolleri\\ASPNetKontrolleri_Ders\\ASPKontrolleri\\AlpHocaKullaniciGiris.aspx",
+              "RelativeToolTip": "ASPKontrolleri\\AlpHocaKullaniciGiris.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2025-09-09T07:11:36.211Z",
+              "WhenOpened": "2025-09-15T11:47:48.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BasitKullaniciGirisi.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\kaana\\source\\repos\\ASPKontrolleri\\ASPNetKontrolleri_Ders\\ASPKontrolleri\\BasitKullaniciGirisi.aspx.cs",
+              "RelativeDocumentMoniker": "ASPKontrolleri\\BasitKullaniciGirisi.aspx.cs",
+              "ToolTip": "C:\\Users\\kaana\\source\\repos\\ASPKontrolleri\\ASPNetKontrolleri_Ders\\ASPKontrolleri\\BasitKullaniciGirisi.aspx.cs",
+              "RelativeToolTip": "ASPKontrolleri\\BasitKullaniciGirisi.aspx.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAwwBsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T08:39:53.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BasitKullaniciGirisi.aspx",
+              "DocumentMoniker": "C:\\Users\\kaana\\source\\repos\\ASPKontrolleri\\ASPNetKontrolleri_Ders\\ASPKontrolleri\\BasitKullaniciGirisi.aspx",
+              "RelativeDocumentMoniker": "ASPKontrolleri\\BasitKullaniciGirisi.aspx",
+              "ToolTip": "C:\\Users\\kaana\\source\\repos\\ASPKontrolleri\\ASPNetKontrolleri_Ders\\ASPKontrolleri\\BasitKullaniciGirisi.aspx",
+              "RelativeToolTip": "ASPKontrolleri\\BasitKullaniciGirisi.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-11T08:28:32.995Z",
               "EditorCaption": ""
             }
           ]

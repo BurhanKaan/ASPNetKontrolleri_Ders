@@ -11,7 +11,12 @@ namespace ASPKontrolleri
     {
         protected void Page_Load(object sender, EventArgs e)
         {
+            this.Title = "Ben Sayfa Açılmadan önce çalışırım";
+        }
 
+        protected void btn_degistir_Click(object sender, EventArgs e)
+        {
+            this.Title = "Buton Tıklanınca değiştirildi";
         }
     }
 }
